@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>يا عبادي — مواقيت الصلاة والصامت التلقائي</title>
+<meta name="description" content="تطبيق يا عبادي: موبايلك هيسكت لوحده وقت الصلاة ويرجع لوحده. مواقيت صلاة دقيقة، أذان، قبلة، أذكار وتدبر يومي. مجاني تمامًا وبدون إعلانات.">
+<link rel="icon" href="assets/icon.jpg">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#f4faf7;color:#12352b;line-height:1.8;font-size:19px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(160deg,#0d5149,#0a3d36);color:#fff;text-align:center;padding:48px 20px 56px}
+header img.icon{width:128px;height:128px;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+h1{font-size:44px;margin:14px 0 2px}
+.sub{font-size:21px;opacity:.92}
+.hero{font-size:30px;font-weight:800;line-height:1.6;margin:26px auto 8px;max-width:720px}
+.hero2{font-size:20px;opacity:.95;max-width:680px;margin:0 auto}
+.btn{display:inline-block;background:#1db954;background:#16a34a;color:#fff;font-size:26px;font-weight:800;text-decoration:none;padding:18px 44px;border-radius:999px;margin:28px 0 10px;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.btn:active{transform:scale(.98)}
+.badges{font-size:17px;opacity:.95}
+section{padding:44px 0 8px}
+h2{font-size:30px;color:#0d5149;text-align:center;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #dcebe3;border-radius:18px;padding:22px;text-align:center}
+.card .e{font-size:38px}
+.card h3{font-size:21px;color:#0d5149;margin:6px 0 4px}
+.card p{font-size:17px;color:#3c5a50}
+.steps{max-width:720px;margin:0 auto}
+.step{background:#fff;border:1px solid #dcebe3;border-radius:18px;padding:20px 22px;margin-bottom:14px;display:flex;gap:16px;align-items:flex-start}
+.num{background:#0d5149;color:#fff;font-weight:800;font-size:22px;min-width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:21px;color:#0d5149}
+.step p{font-size:17px;color:#3c5a50}
+.note{background:#e8f5ee;border:1px solid #bfe3cf;border-radius:18px;padding:20px 22px;max-width:720px;margin:6px auto 0;font-size:17px}
+.shots{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+.shots figure{text-align:center}
+.shots img{width:240px;max-width:80vw;border-radius:22px;border:1px solid #dcebe3;box-shadow:0 8px 24px rgba(13,81,73,.15)}
+.shots figcaption{font-size:16px;color:#3c5a50;margin-top:8px}
+.qr{text-align:center;background:#fff;border:1px solid #dcebe3;border-radius:22px;padding:30px 20px;max-width:520px;margin:0 auto}
+.qr img{width:240px;height:240px}
+.qr p{font-size:18px}
+.faq{max-width:720px;margin:0 auto}
+.faq details{background:#fff;border:1px solid #dcebe3;border-radius:16px;padding:16px 20px;margin-bottom:12px}
+.faq summary{font-weight:700;font-size:19px;color:#0d5149;cursor:pointer}
+.faq p{font-size:17px;color:#3c5a50;margin-top:8px}
+.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding-bottom:10px}
+.social a{background:#0d5149;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:12px 26px;border-radius:999px}
+.cta{text-align:center;padding:20px 0 50px}
+.cta .btn{margin-top:6px}
+footer{background:#0a3d36;color:#cfe8dd;text-align:center;padding:26px 20px;font-size:16px}
+@media(max-width:560px){h1{font-size:36px}.hero{font-size:25px}.btn{font-size:23px;padding:16px 32px}body{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+  <img class="icon" src="assets/icon.jpg" alt="أيقونة تطبيق يا عبادي">
+  <h1>يا عبادي</h1>
+  <div class="sub">مواقيت الصلاة والأذان</div>
+  <div class="hero">🔕 موبايلك هيسكت لوحده وقت الصلاة…<br>ويرجع لوحده بعد ما تخلّص</div>
+  <p class="hero2">من غير ما تفتكر تعمل صامت، ومن غير ما تنسى ترجّعه. صلِّ وانت مطمئن، ومفيش إزعاج ليك ولا للي حواليك.</p>
+  <a class="btn" href="https://github.com/manonly68-ship-it/ya-ebadi/releases/latest/download/ya-ebadi.apk">⬇️ حمّل التطبيق مجانًا</a>
+  <div class="badges">مجاني تمامًا • بدون إعلانات • حجم صغير جدًا • لأندرويد</div>
+</header>
+
+<div class="wrap">
+<section>
+  <h2>إيه اللي هتلاقيه في البرنامج؟</h2>
+  <div class="grid">
+    <div class="card"><div class="e">🔕</div><h3>الصامت التلقائي</h3><p>الموبايل يسكت لوحده مع الأذان ويرجع لطبيعته لوحده بعد الصلاة.</p></div>
+    <div class="card"><div class="e">🕌</div><h3>مواقيت دقيقة</h3><p>مواقيت صلاة مضبوطة لمدينتك على طريقة الهيئة المصرية للمساحة.</p></div>
+    <div class="card"><div class="e">📢</div><h3>أذان بأصوات كتير</h3><p>اختر صوت المؤذن اللي بتحبه، وبيتحمّل مرة واحدة ويشتغل بعدها من غير إنترنت.</p></div>
+    <div class="card"><div class="e">🧭</div><h3>اتجاه القبلة</h3><p>بوصلة سهلة توصّلك لاتجاه القبلة في أي مكان.</p></div>
+    <div class="card"><div class="e">📿</div><h3>أذكار وتسبيح</h3><p>أذكار الصباح والمساء وغيرها، وسبحة إلكترونية سهلة.</p></div>
+    <div class="card"><div class="e">🌿</div><h3>تدبّر يومي</h3><p>كل يوم آية بتفسيرها وحديث، لأكتر من ثلاثة أشهر من غير تكرار.</p></div>
+    <div class="card"><div class="e">📴</div><h3>يشتغل من غير إنترنت</h3><p>خفيف على الموبايلات الضعيفة، وكل حاجة شغالة من غير نت.</p></div>
+    <div class="card"><div class="e">🔋</div><h3>ما بيستهلكش بطارية</h3><p>اطمئن: البرنامج لا يستهلك البطارية في الخلفية، ويعمل لحظات الأذان والتذكير فقط.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>إزاي تحمّله وتشغّله؟</h2>
+  <div class="steps">
+    <div class="step"><div class="num">١</div><div><h3>حمّل البرنامج</h3><p>اضغط زر التحميل اللي فوق، هيتحمّل في ثواني لأن حجمه صغير جدًا.</p></div></div>
+    <div class="step"><div class="num">٢</div><div><h3>ثبّته على موبايلك</h3><p>افتح الملف اللي اتحمّل واضغط «تثبيت». لو الموبايل سألك عن السماح بالتثبيت، وافق مرة واحدة بس — ده إجراء طبيعي لأي برنامج من خارج المتجر، والبرنامج آمن وبدون إعلانات ولا تتبّع.</p></div></div>
+    <div class="step"><div class="num">٣</div><div><h3>فعّل الأذونات خطوة بخطوة</h3><p>أول ما تفتح البرنامج هيمشي معاك خطوة خطوة بالترتيب وببساطة، عشان الأذان والصامت التلقائي يشتغلوا صح. وبعدها اضغط «ابدأ استخدام التطبيق».</p></div></div>
+  </div>
+  <div class="note">💡 البرنامج بيحدّث نفسه بنفسه: لما تنزل نسخة جديدة هيعرض عليك التحديث وانت فاتحه، من غير ما تدوّر على روابط تاني.</div>
+</section>
+
+<section>
+  <h2>شوف البرنامج من جوه</h2>
+  <div class="shots">
+    <figure><img src="assets/home.png" alt="الشاشة الرئيسية"><figcaption>الشاشة الرئيسية ومواقيت الصلاة</figcaption></figure>
+    <figure><img src="assets/perms.png" alt="خطوات الأذونات"><figcaption>الأذونات خطوة بخطوة ببساطة</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>صوّر الباركود وحمّل على طول</h2>
+  <div class="qr">
+    <img src="assets/qr.png" alt="باركود تحميل تطبيق يا عبادي">
+    <p>وجّه كاميرا الموبايل على الباركود، وهيبدأ التحميل على طول بإذن الله.</p>
+  </div>
+</section>
+
+<section>
+  <h2>أسئلة بسيطة</h2>
+  <div class="faq">
+    <details><summary>البرنامج بفلوس؟</summary><p>لأ، مجاني تمامًا لوجه الله، وبدون إعلانات ولا اشتراكات.</p></details>
+    <details><summary>بيشتغل من غير إنترنت؟</summary><p>أيوه، المواقيت والأذان والأذكار والقبلة والتدبر كلها شغالة من غير نت بعد التحميل.</p></details>
+    <details><summary>هيستهلك بطارية الموبايل؟</summary><p>لأ، البرنامج لا يعمل في الخلفية، وبيصحى لحظات الأذان والتذكير فقط.</p></details>
+    <details><summary>بيشتغل على الآيفون؟</summary><p>حاليًا البرنامج لأندرويد فقط.</p></details>
+    <details><summary>الصامت التلقائي بيشتغل إزاي؟</summary><p>مع وقت الأذان الموبايل يدخل وضع الصامت لوحده، وبعد مدة الصلاة يرجع لطبيعته لوحده، من غير أي تدخل منك.</p></details>
+  </div>
+</section>
+
+<section>
+  <h2>تابعنا وشارك الأجر</h2>
+  <div class="social">
+    <a href="https://www.facebook.com/profile.php?id=61597372397248">فيسبوك</a>
+    <a href="https://www.instagram.com/mamakarem24">إنستجرام</a>
+    <a href="https://www.tiktok.com/@user1054132354458">تيك توك</a>
+    <a href="https://youtube.com/@Manonly-h9s">يوتيوب</a>
+  </div>
+  <div class="cta">
+    <a class="btn" href="https://github.com/manonly68-ship-it/ya-ebadi/releases/latest/download/ya-ebadi.apk">⬇️ حمّل يا عبادي الآن</a>
+    <div>شاركه مع أهلك وأصحابك، والدال على الخير كفاعله 🤲</div>
+  </div>
+</section>
+</div>
+
+<footer>يا عبادي — تطبيق مجاني لوجه الله، بدون إعلانات ولا تتبّع.<br>لا تنسونا من صالح دعائكم 🤲</footer>
+</body>
+</html>
