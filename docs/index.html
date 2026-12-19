@@ -8,47 +8,45 @@
 <link rel="icon" href="assets/icon.jpg">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#f4faf7;color:#12352b;line-height:1.8;font-size:19px}
-.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
-header{background:linear-gradient(160deg,#0d5149,#0a3d36);color:#fff;text-align:center;padding:48px 20px 56px}
-header img.icon{width:128px;height:128px;border-radius:28px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
-h1{font-size:44px;margin:14px 0 2px}
-.sub{font-size:21px;opacity:.92}
-.hero{font-size:30px;font-weight:800;line-height:1.6;margin:26px auto 8px;max-width:720px}
-.hero2{font-size:20px;opacity:.95;max-width:680px;margin:0 auto}
-.btn{display:inline-block;background:#1db954;background:#16a34a;color:#fff;font-size:26px;font-weight:800;text-decoration:none;padding:18px 44px;border-radius:999px;margin:28px 0 10px;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#eef7f2;color:#0b2e25;line-height:1.9;font-size:21px;font-weight:500}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(160deg,#0d5149,#07332d);color:#fff;text-align:center;padding:56px 20px 64px}
+header img.icon{width:150px;height:150px;border-radius:32px;box-shadow:0 12px 34px rgba(0,0,0,.4)}
+h1{font-size:56px;font-weight:900;margin:16px 0 2px;line-height:1.3}
+.sub{font-size:25px;font-weight:700;color:#d9f2e4}
+.hero{font-size:36px;font-weight:900;line-height:1.65;margin:30px auto 10px;max-width:780px}
+.hero2{font-size:23px;color:#eafff3;max-width:720px;margin:0 auto}
+.btn{display:inline-block;background:#12b76a;color:#fff;font-size:30px;font-weight:900;text-decoration:none;padding:20px 52px;border-radius:999px;margin:32px 0 14px;box-shadow:0 10px 26px rgba(0,0,0,.35);border:3px solid #7ce8b0}
 .btn:active{transform:scale(.98)}
-.badges{font-size:17px;opacity:.95}
-section{padding:44px 0 8px}
-h2{font-size:30px;color:#0d5149;text-align:center;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:#fff;border:1px solid #dcebe3;border-radius:18px;padding:22px;text-align:center}
-.card .e{font-size:38px}
-.card h3{font-size:21px;color:#0d5149;margin:6px 0 4px}
-.card p{font-size:17px;color:#3c5a50}
-.steps{max-width:720px;margin:0 auto}
-.step{background:#fff;border:1px solid #dcebe3;border-radius:18px;padding:20px 22px;margin-bottom:14px;display:flex;gap:16px;align-items:flex-start}
-.num{background:#0d5149;color:#fff;font-weight:800;font-size:22px;min-width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.step h3{font-size:21px;color:#0d5149}
-.step p{font-size:17px;color:#3c5a50}
-.note{background:#e8f5ee;border:1px solid #bfe3cf;border-radius:18px;padding:20px 22px;max-width:720px;margin:6px auto 0;font-size:17px}
-.shots{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+.badges{font-size:20px;font-weight:700;color:#d9f2e4}
+section{padding:52px 0 10px}
+h2{font-size:38px;font-weight:900;color:#0a453c;text-align:center;margin-bottom:28px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:20px}
+.card{background:#fff;border:2px solid #cfe6d8;border-radius:22px;padding:28px 22px;text-align:center;box-shadow:0 6px 18px rgba(10,69,60,.08)}
+.ic{width:84px;height:84px;margin:0 auto 12px;background:#e3f5ea;border:2px solid #9fd8b8;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.ic svg{width:46px;height:46px;stroke:#0a6b4f;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:25px;font-weight:900;color:#0a453c;margin:4px 0 6px}
+.card p{font-size:20px;color:#274d40}
+.steps{max-width:780px;margin:0 auto}
+.step{background:#fff;border:2px solid #cfe6d8;border-radius:22px;padding:24px;margin-bottom:16px;display:flex;gap:18px;align-items:flex-start;box-shadow:0 6px 18px rgba(10,69,60,.08)}
+.num{background:#0d5149;color:#fff;font-weight:900;font-size:27px;min-width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:25px;font-weight:900;color:#0a453c}
+.step p{font-size:20px;color:#274d40}
+.note{background:#dff3e7;border:2px solid #9fd8b8;border-radius:22px;padding:24px;max-width:780px;margin:8px auto 0;font-size:20px;font-weight:700;color:#0b3d31}
+.shots{display:flex;gap:24px;justify-content:center;flex-wrap:wrap}
 .shots figure{text-align:center}
-.shots img{width:240px;max-width:80vw;border-radius:22px;border:1px solid #dcebe3;box-shadow:0 8px 24px rgba(13,81,73,.15)}
-.shots figcaption{font-size:16px;color:#3c5a50;margin-top:8px}
-.qr{text-align:center;background:#fff;border:1px solid #dcebe3;border-radius:22px;padding:30px 20px;max-width:520px;margin:0 auto}
-.qr img{width:240px;height:240px}
-.qr p{font-size:18px}
-.faq{max-width:720px;margin:0 auto}
-.faq details{background:#fff;border:1px solid #dcebe3;border-radius:16px;padding:16px 20px;margin-bottom:12px}
-.faq summary{font-weight:700;font-size:19px;color:#0d5149;cursor:pointer}
-.faq p{font-size:17px;color:#3c5a50;margin-top:8px}
-.social{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;padding-bottom:10px}
-.social a{background:#0d5149;color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:12px 26px;border-radius:999px}
-.cta{text-align:center;padding:20px 0 50px}
-.cta .btn{margin-top:6px}
-footer{background:#0a3d36;color:#cfe8dd;text-align:center;padding:26px 20px;font-size:16px}
-@media(max-width:560px){h1{font-size:36px}.hero{font-size:25px}.btn{font-size:23px;padding:16px 32px}body{font-size:18px}}
+.shots img{width:265px;max-width:84vw;border-radius:24px;border:2px solid #cfe6d8;box-shadow:0 10px 26px rgba(10,69,60,.18)}
+.shots figcaption{font-size:19px;font-weight:700;color:#274d40;margin-top:10px}
+.faq{max-width:780px;margin:0 auto}
+.faq details{background:#fff;border:2px solid #cfe6d8;border-radius:18px;padding:18px 22px;margin-bottom:14px}
+.faq summary{font-weight:900;font-size:22px;color:#0a453c;cursor:pointer}
+.faq p{font-size:20px;color:#274d40;margin-top:8px}
+.social{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;padding-bottom:12px}
+.social a{background:#0d5149;color:#fff;text-decoration:none;font-weight:900;font-size:21px;padding:14px 32px;border-radius:999px}
+.cta{text-align:center;padding:24px 0 56px;font-size:21px;font-weight:700}
+.cta .btn{margin-top:8px}
+footer{background:#07332d;color:#d9f2e4;text-align:center;padding:30px 20px;font-size:19px;font-weight:700;line-height:1.9}
+@media(max-width:560px){h1{font-size:44px}.hero{font-size:29px}.hero2{font-size:21px}.btn{font-size:26px;padding:18px 36px}body{font-size:20px}h2{font-size:32px}header img.icon{width:128px;height:128px}}
 </style>
 </head>
 <body>
@@ -56,9 +54,9 @@ footer{background:#0a3d36;color:#cfe8dd;text-align:center;padding:26px 20px;font
   <img class="icon" src="assets/icon.jpg" alt="أيقونة تطبيق يا عبادي">
   <h1>يا عبادي</h1>
   <div class="sub">مواقيت الصلاة والأذان</div>
-  <div class="hero">🔕 موبايلك هيسكت لوحده وقت الصلاة…<br>ويرجع لوحده بعد ما تخلّص</div>
+  <div class="hero">موبايلك هيسكت لوحده وقت الصلاة…<br>ويرجع لوحده بعد ما تخلّص</div>
   <p class="hero2">من غير ما تفتكر تعمل صامت، ومن غير ما تنسى ترجّعه. صلِّ وانت مطمئن، ومفيش إزعاج ليك ولا للي حواليك.</p>
-  <a class="btn" href="https://github.com/manonly68-ship-it/ya-ebadi/releases/latest/download/ya-ebadi.apk">⬇️ حمّل التطبيق مجانًا</a>
+  <a class="btn" href="https://github.com/manonly68-ship-it/ya-ebadi/releases/latest/download/ya-ebadi.apk">حمّل التطبيق مجانًا</a>
   <div class="badges">مجاني تمامًا • بدون إعلانات • حجم صغير جدًا • لأندرويد</div>
 </header>
 
@@ -66,14 +64,14 @@ footer{background:#0a3d36;color:#cfe8dd;text-align:center;padding:26px 20px;font
 <section>
   <h2>إيه اللي هتلاقيه في البرنامج؟</h2>
   <div class="grid">
-    <div class="card"><div class="e">🔕</div><h3>الصامت التلقائي</h3><p>الموبايل يسكت لوحده مع الأذان ويرجع لطبيعته لوحده بعد الصلاة.</p></div>
-    <div class="card"><div class="e">🕌</div><h3>مواقيت دقيقة</h3><p>مواقيت صلاة مضبوطة لمدينتك على طريقة الهيئة المصرية للمساحة.</p></div>
-    <div class="card"><div class="e">📢</div><h3>أذان بأصوات كتير</h3><p>اختر صوت المؤذن اللي بتحبه، وبيتحمّل مرة واحدة ويشتغل بعدها من غير إنترنت.</p></div>
-    <div class="card"><div class="e">🧭</div><h3>اتجاه القبلة</h3><p>بوصلة سهلة توصّلك لاتجاه القبلة في أي مكان.</p></div>
-    <div class="card"><div class="e">📿</div><h3>أذكار وتسبيح</h3><p>أذكار الصباح والمساء وغيرها، وسبحة إلكترونية سهلة.</p></div>
-    <div class="card"><div class="e">🌿</div><h3>تدبّر يومي</h3><p>كل يوم آية بتفسيرها وحديث، لأكتر من ثلاثة أشهر من غير تكرار.</p></div>
-    <div class="card"><div class="e">📴</div><h3>يشتغل من غير إنترنت</h3><p>خفيف على الموبايلات الضعيفة، وكل حاجة شغالة من غير نت.</p></div>
-    <div class="card"><div class="e">🔋</div><h3>ما بيستهلكش بطارية</h3><p>اطمئن: البرنامج لا يستهلك البطارية في الخلفية، ويعمل لحظات الأذان والتذكير فقط.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/><path d="M4 4l16 16"/></svg></div><h3>الصامت التلقائي</h3><p>الموبايل يسكت لوحده مع الأذان ويرجع لطبيعته لوحده بعد الصلاة.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><h3>مواقيت دقيقة</h3><p>مواقيت صلاة مضبوطة لمدينتك على طريقة الهيئة المصرية للمساحة.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l5 4V6l-5 4H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6"/><path d="M18 6.5a8 8 0 0 1 0 11"/></svg></div><h3>أذان بأصوات كتير</h3><p>اختر صوت المؤذن اللي بتحبه، وبيتحمّل مرة واحدة ويشتغل بعدها من غير إنترنت.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/><circle cx="12" cy="12" r=".6" fill="#0a6b4f"/></svg></div><h3>اتجاه القبلة</h3><p>بوصلة سهلة توصّلك لاتجاه القبلة في أي مكان.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="17.5" cy="8" r="1.8"/><circle cx="18.5" cy="14" r="1.8"/><circle cx="15" cy="18.5" r="1.8"/><circle cx="9" cy="18.5" r="1.8"/><circle cx="5.5" cy="14" r="1.8"/><circle cx="6.5" cy="8" r="1.8"/></svg></div><h3>أذكار وتسبيح</h3><p>أذكار الصباح والمساء وغيرها، وسبحة إلكترونية سهلة.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.6-5-2-8-2v14c3 0 6 .4 8 2 2-1.6 5-2 8-2V4c-3 0-6 .4-8 2z"/><path d="M12 6v14"/></svg></div><h3>تدبّر يومي</h3><p>كل يوم آية بتفسيرها وحديث، لأكتر من ثلاثة أشهر من غير تكرار.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 10a13 13 0 0 1 18 0"/><path d="M6.5 13.5a8.5 8.5 0 0 1 11 0"/><circle cx="12" cy="18" r="1.4" fill="#0a6b4f"/><path d="M4 4l16 16"/></svg></div><h3>يشتغل من غير إنترنت</h3><p>خفيف على الموبايلات الضعيفة، وكل حاجة شغالة من غير نت.</p></div>
+    <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="15" height="8" rx="2"/><path d="M21 11v2"/><path d="M6.5 11v2M10 11v2M13.5 11v2"/></svg></div><h3>ما بيستهلكش بطارية</h3><p>اطمئن: البرنامج لا يستهلك البطارية في الخلفية، ويعمل لحظات الأذان والتذكير فقط.</p></div>
   </div>
 </section>
 
@@ -84,7 +82,7 @@ footer{background:#0a3d36;color:#cfe8dd;text-align:center;padding:26px 20px;font
     <div class="step"><div class="num">٢</div><div><h3>ثبّته على موبايلك</h3><p>افتح الملف اللي اتحمّل واضغط «تثبيت». لو الموبايل سألك عن السماح بالتثبيت، وافق مرة واحدة بس — ده إجراء طبيعي لأي برنامج من خارج المتجر، والبرنامج آمن وبدون إعلانات ولا تتبّع.</p></div></div>
     <div class="step"><div class="num">٣</div><div><h3>فعّل الأذونات خطوة بخطوة</h3><p>أول ما تفتح البرنامج هيمشي معاك خطوة خطوة بالترتيب وببساطة، عشان الأذان والصامت التلقائي يشتغلوا صح. وبعدها اضغط «ابدأ استخدام التطبيق».</p></div></div>
   </div>
-  <div class="note">💡 البرنامج بيحدّث نفسه بنفسه: لما تنزل نسخة جديدة هيعرض عليك التحديث وانت فاتحه، من غير ما تدوّر على روابط تاني.</div>
+  <div class="note">البرنامج بيحدّث نفسه بنفسه: لما تنزل نسخة جديدة هيعرض عليك التحديث وانت فاتحه، من غير ما تدوّر على روابط تاني.</div>
 </section>
 
 <section>
@@ -92,14 +90,6 @@ footer{background:#0a3d36;color:#cfe8dd;text-align:center;padding:26px 20px;font
   <div class="shots">
     <figure><img src="assets/home.png" alt="الشاشة الرئيسية"><figcaption>الشاشة الرئيسية ومواقيت الصلاة</figcaption></figure>
     <figure><img src="assets/perms.png" alt="خطوات الأذونات"><figcaption>الأذونات خطوة بخطوة ببساطة</figcaption></figure>
-  </div>
-</section>
-
-<section>
-  <h2>صوّر الباركود وحمّل على طول</h2>
-  <div class="qr">
-    <img src="assets/qr.png" alt="باركود تحميل تطبيق يا عبادي">
-    <p>وجّه كاميرا الموبايل على الباركود، وهيبدأ التحميل على طول بإذن الله.</p>
   </div>
 </section>
 
@@ -123,12 +113,12 @@ footer{background:#0a3d36;color:#cfe8dd;text-align:center;padding:26px 20px;font
     <a href="https://youtube.com/@Manonly-h9s">يوتيوب</a>
   </div>
   <div class="cta">
-    <a class="btn" href="https://github.com/manonly68-ship-it/ya-ebadi/releases/latest/download/ya-ebadi.apk">⬇️ حمّل يا عبادي الآن</a>
-    <div>شاركه مع أهلك وأصحابك، والدال على الخير كفاعله 🤲</div>
+    <a class="btn" href="https://github.com/manonly68-ship-it/ya-ebadi/releases/latest/download/ya-ebadi.apk">حمّل يا عبادي الآن</a>
+    <div>شاركه مع أهلك وأصحابك، والدال على الخير كفاعله</div>
   </div>
 </section>
 </div>
 
-<footer>يا عبادي — تطبيق مجاني لوجه الله، بدون إعلانات ولا تتبّع.<br>لا تنسونا من صالح دعائكم 🤲</footer>
+<footer>يا عبادي — تطبيق مجاني لوجه الله، بدون إعلانات ولا تتبّع.<br>لا تنسونا من صالح دعائكم</footer>
 </body>
 </html>
