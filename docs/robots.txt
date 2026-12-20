@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://manonly68-ship-it.github.io/ya-ebadi/sitemap.xml
